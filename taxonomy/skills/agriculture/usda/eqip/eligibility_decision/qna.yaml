@@ -1,0 +1,40 @@
+version: 2
+task_description: |
+  Teach the model how to evaluate basic eligibility for the USDA Environmental
+  Quality Incentives Program (EQIP) based on land type, producer status,
+  income limits, and conservation practices.
+created_by: SatishChandra402
+seed_examples:
+  - question: |
+      A producer owns cropland, has control of the land, and earns less than
+      $900,000 in average adjusted gross income. Are they eligible for EQIP?
+    answer: |
+      Yes. EQIP is available to producers who own or control eligible land
+      used for agricultural production and whose average adjusted gross
+      income is below the program limit.
+
+  - question: |
+      Is there a minimum acreage requirement to qualify for EQIP?
+    answer: |
+      No. EQIP does not have a minimum acreage requirement, although it is
+      a competitive program and applications are ranked.
+
+  - question: |
+      A producer manages pastureland but has not established farm records
+      with the Farm Service Agency. Can they apply for EQIP?
+    answer: |
+      The producer must establish or update farm records with the Farm
+      Service Agency before they can be considered eligible for EQIP.
+
+  - question: |
+      Does participation in EQIP require land to be taken out of agricultural
+      production?
+    answer: |
+      No. EQIP is designed for working lands and supports conservation
+      practices while maintaining agricultural production.
+
+  - question: |
+      Are non-industrial private forest lands eligible under EQIP?
+    answer: |
+      Yes. EQIP eligibility includes non-industrial private forest land
+      managed for forest-related production.

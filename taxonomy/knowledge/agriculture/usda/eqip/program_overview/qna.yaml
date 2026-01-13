@@ -1,0 +1,73 @@
+version: 3
+domain: agriculture
+created_by: SatishChandra402
+seed_examples:
+  - context: |
+      The Environmental Quality Incentives Program (EQIP) is a voluntary
+      conservation program administered by the USDA Natural Resources
+      Conservation Service. It provides technical and financial assistance
+      to agricultural producers to address natural resource concerns on
+      working lands.
+    questions_and_answers:
+      - question: |
+          What is the purpose of EQIP?
+        answer: |
+          EQIP provides technical and financial assistance to agricultural
+          producers to help address natural resource concerns while
+          maintaining agricultural production.
+      - question: |
+          Who administers the EQIP program?
+        answer: |
+          EQIP is administered by the USDA Natural Resources Conservation
+          Service.
+      - question: |
+          Is EQIP participation mandatory?
+        answer: |
+          No. EQIP is a voluntary conservation program.
+
+  - context: |
+      Eligible land under EQIP includes cropland, rangeland, pastureland,
+      non-industrial private forest land, and other farm or ranch lands.
+      EQIP does not require land to be taken out of production.
+    questions_and_answers:
+      - question: |
+          What types of land are eligible for EQIP?
+        answer: |
+          Eligible land includes cropland, rangeland, pastureland, and
+          non-industrial private forest land.
+      - question: |
+          Does EQIP require land to be removed from production?
+        answer: |
+          No. EQIP supports conservation practices on working lands.
+      - question: |
+          Can forest land be eligible for EQIP?
+        answer: |
+          Yes. Non-industrial private forest land is eligible under EQIP.
+
+  - context: |
+      To be eligible for EQIP, producers must own or control eligible land,
+      meet income eligibility requirements, and establish farm records with
+      the USDA Farm Service Agency.
+    questions_and_answers:
+      - question: |
+          What records must producers maintain to apply for EQIP?
+        answer: |
+          Producers must establish and maintain farm records with the USDA
+          Farm Service Agency.
+      - question: |
+          Is there an income limit for EQIP eligibility?
+        answer: |
+          Yes. Producers must meet federal income eligibility requirements.
+      - question: |
+          Must producers own the land to apply for EQIP?
+        answer: |
+          Producers must own or have control of the eligible land.
+
+document_outline: |
+  Overview of the USDA Environmental Quality Incentives Program including
+  eligibility, land types, and conservation goals.
+document:
+  repo: https://github.com/SatishChandra402/eqip-instructlab-taxonomy
+  commit: TBD
+  patterns:
+    - "knowledge_docs/eqip_factsheet.md"
